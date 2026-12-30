@@ -5,13 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=02569B&center=true&vCenter=true&width=650&lines=Flutter+%26+Dart+Expert+%7C+5%2B+Years+Experience;Figma+to+Pixel-Perfect+Flutter+UI;Firebase+%7C+REST+APIs+%7C+Clean+Architecture;Available+for+Freelance+Projects+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <a href="https://www.upwork.com/freelancers/~01e132561b07587f8d"><img src="https://img.shields.io/badge/Hire%20me%20on-Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
-  <a href="https://www.fiverr.com/rizwanmughal21"><img src="https://img.shields.io/badge/Hire%20me%20on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-  <a href="https://www.linkedin.com/in/rizwan-ali-ashraf-66a655176"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rizwanaliali568@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
 ---
 
 ## 🚀 About Me
@@ -98,11 +91,6 @@ I'm a **Flutter developer with 5+ years of experience** turning ideas into fast,
 ---
 
 <h3 align="center">🤝 Have an app idea? Let's build it together!</h3>
-
-<p align="center">
-  <a href="https://www.upwork.com/freelancers/~01e132561b07587f8d"><img src="https://img.shields.io/badge/Hire%20me%20on-Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
-  <a href="https://www.fiverr.com/rizwanmughal21"><img src="https://img.shields.io/badge/Hire%20me%20on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rizwanali494&label=Profile%20Views&color=02569B&style=flat" alt="Profile views" />
